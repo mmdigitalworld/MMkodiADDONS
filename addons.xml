@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+  <addon id="plugin.video.mmiptvlist" name="MMiptvLIST" version="1.15.1" provider-name="MMkodiADDONS">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0"/>
+      <import addon="script.module.requests"/>
+      <import addon="inputstream.adaptive" optional="true"/>
+      <import addon="inputstream.ffmpegdirect" optional="true"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="de">MMiptvLIST von MMkodiADDONS</summary>
+      <description lang="de">IPTV-Addon mit externen M3U-Playlisten und integriertem CineMM DELUXE.</description>
+      <platform>all</platform>
+    </extension>
+  </addon>
+  <addon id="plugin.video.cinemmdeluxe" name="CineMM DELUXE" version="0.5.1" provider-name="MMkodiADDONS">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0"/>
+      <import addon="script.module.resolveurl" version="5.1.192"/>
+      <import addon="script.module.web-pdb" version="1.6.2" optional="true"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="de">CineMM DELUXE Filme und Serien</summary>
+      <description lang="de">CineMM DELUXE von MMkodiADDONS.</description>
+      <platform>all</platform>
+    </extension>
+  </addon>
+</addons>

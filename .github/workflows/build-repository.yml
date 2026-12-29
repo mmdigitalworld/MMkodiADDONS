@@ -31,7 +31,7 @@ jobs:
 
           root = Path('.')
           packages = [
-              root / 'plugin.video.mmiptvlist/plugin.video.mmiptvlist-1.15.1.zip',
+              root / 'plugin.video.mmiptvlist/plugin.video.mmiptvlist-1.14.0.zip',
               root / 'plugin.video.cinemmdeluxe/plugin.video.cinemmdeluxe-0.5.1.zip',
           ]
 

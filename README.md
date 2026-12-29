@@ -6,7 +6,7 @@ Kodi Add-on Repository von MMkodiADDONS.
 `https://raw.githubusercontent.com/mmdigitalworld/MMkodiADDONS/main/`
 
 ## Add-ons
-- MMiptvLIST — Version 1.15.1
+- MMiptvLIST — Version 1.14.0
 - CineMM DELUXE — Version 0.5.1
 
 ## Installation

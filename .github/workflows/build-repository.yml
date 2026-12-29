@@ -45,7 +45,7 @@ jobs:
                       raise SystemExit(f'No addon.xml found in {package}')
                   xml_bytes = archive.read(candidates[0])
                   ET.fromstring(xml_bytes)
-                  addons.append(xml_bytes)
+                  xml_bytes = re.sub(rb'<\\?xml[^>]*\\?>\\s*', b'', xml_bytes, count=1)\n              addons.append(xml_bytes)
 
           catalog = b'<?xml version="1.0" encoding="UTF-8"?>\\n<addons>\\n' + b'\\n'.join(addons) + b'\\n</addons>\\n'
           ET.fromstring(catalog)
